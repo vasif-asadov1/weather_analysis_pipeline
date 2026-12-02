@@ -136,3 +136,11 @@ Desktop.ini
 # Local AI-Assisted Development Documentation
 # ============================================================
 
+
+# Snowflake private keys
+*.p8
+*.p8.enc
+
+# Snowflake private keys
+*.p8
+*.p8.enc

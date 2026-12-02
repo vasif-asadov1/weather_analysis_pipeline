@@ -1,0 +1,41 @@
+
+historical:
+  start_date: "2018-01-01"
+  end_date: "2026-10-25"
+  source_overrides: {}
+
+batching:
+  preferred_granularity: yearly
+  fallback_granularities:
+    - monthly
+
+execution:
+  mode: sequential
+
+pacing:
+  min_interval_seconds: 2
+  max_interval_seconds: 3
+
+quota:
+  per_minute: 600
+  per_hour: 5000
+  per_day: 10000
+  per_month: 300000
+
+http:
+  connect_timeout_seconds: 15
+  read_timeout_seconds: 120
+
+retry:
+  max_attempts: 3
+  initial_delay_seconds: 15
+  max_delay_seconds: 120
+  exponential_backoff: true
+  jitter: true
+
+storage:
+  raw_dir: "data/raw"
+  manifest_db: "data/manifests/ingestion.sqlite3"
+
+logging:
+  level: INFO

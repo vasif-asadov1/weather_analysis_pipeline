@@ -24,3 +24,11 @@ dev = [
     "responses>=0.26.3",
     "ruff>=0.17.6",
 ]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "weather_pipeline"
+module-root = "src"
